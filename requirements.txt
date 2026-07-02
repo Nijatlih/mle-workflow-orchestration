@@ -1,0 +1,9 @@
+prefect==3.6.25
+prefect-sqlalchemy==0.6.1
+pandas==3.0.2
+pyarrow==23.0.1
+sqlalchemy==2.0.48
+psycopg2-binary==2.9.11
+click==8.3.1
+dbt-postgres==1.10.0
+prefect-dbt==0.7.20
